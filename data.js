@@ -1,5 +1,5 @@
 /* ============================================================================
-   PORTFOLIO CONTENT — the only file you need to edit to update the site.
+   PORTFOLIO CONTENT: the only file you need to edit to update the site.
 
    Add a new GitHub project: copy one block in `projects`, change the fields,
    commit, push. The site rebuilds itself (GitHub Pages, ~1 minute).
@@ -28,7 +28,7 @@ window.PORTFOLIO = {
     { id: "youtube",   label: "YouTube",   handle: "@m-elgebaly",  url: "https://www.youtube.com/@m-elgebaly/videos",                 text: "" },
   ],
 
-  /* The ladder: how I decide what a problem needs. Same levels as my video series. */
+  /* The ladder: how I decide what a problem needs. Same levels I use in my videos. */
   levels: [
     { lv: 0, name: "Business",         sprite: "09_thinking",     text: "What does the problem cost, who feels it, and who decides? Sometimes the fix is a process change, and nothing gets built." },
     { lv: 1, name: "Data",             sprite: "06_explain",      text: "Look at what is actually happening. A clear analysis or dashboard answers more questions than people expect." },
